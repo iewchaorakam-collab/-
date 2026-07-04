@@ -1,0 +1,6 @@
+{
+  "name": "ระบบบันทึกคะแนนพฤติกรรมนักเรียน",
+  "description": "ระบบบันทึกคะแนนพฤติกรรมนักเรียนสำหรับครูและผู้ดูแลระบบในการให้คะแนนและหักคะแนนพฤติกรรม พร้อมประวัติการบันทึก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
